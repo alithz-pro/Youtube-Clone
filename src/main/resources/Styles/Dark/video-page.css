@@ -14,17 +14,10 @@
 .text {
     -fx-text-fill: rgb(255, 255, 255);
     -fx-fill: rgb(255, 255, 255);
-    /*-fx-text-fill: rgb(0, 0, 0);*/
-    /*-fx-fill: rgb(0, 0, 0);*/
 }
 
 .button {
     -fx-background-color: transparent;
-}
-
-.button-group {
-    /*-fx-background-color: rgb(33, 33, 33);*/
-    /*-fx-background-radius: 20;*/
 }
 
 .svg {
@@ -108,6 +101,7 @@
 
 .progress-bar .track {
     -fx-background-color: rgb(33, 33, 33);
+    -fx-opacity: 50;
 }
 
 .volumeSlider {
@@ -115,6 +109,7 @@
 }
 .volumeSlider .track {
     -fx-background-color: rgb(204,204,204);
+    -fx-opacity: 50;
 }
 .volumeSlider .thumb {
     -fx-background-color: white;
@@ -128,7 +123,6 @@
     -fx-background-color: rgb(0, 0, 0);
     -fx-padding: 35 10 10 10;
     -fx-alignment: top-center;
-    /*-fx-alignment: center;*/
 }
 
 .scroll-pane {
