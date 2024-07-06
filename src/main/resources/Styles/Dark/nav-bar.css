@@ -146,3 +146,16 @@
 .loggedIn-btn:pressed {
     -fx-background-color : rgb(41, 41, 41);
 }
+
+.modeSwitch {
+    -fx-background-radius: 100;
+    -fx-background-color: black;
+}
+
+.modeSwitch:selected {
+    -fx-background-color: white;
+}
+
+.mode-svg {
+    -fx-fill: white;
+}
