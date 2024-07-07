@@ -21,3 +21,7 @@
     -fx-background-radius : 100;
     -fx-text-fill: rgb(200, 200, 200);
 }
+
+.txt {
+    -fx-fill: white;
+}
