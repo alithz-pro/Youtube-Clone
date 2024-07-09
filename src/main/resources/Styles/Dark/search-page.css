@@ -42,7 +42,13 @@
     -fx-text-fill: rgb(255, 255, 255); /* Change this to your desired color */
     -fx-fill: rgb(255, 255, 255); /* Change this to your desired color */
     -fx-background-color: transparent;
-    -fx-text-alignment: center;
+    -fx-background-radius: 7 7 0 0;
+}
+.tab-pane .tab-header-area .tab:hover .tab-label {
+    -fx-background-color: rgb(33,33,33);
+}
+.tab-pane .tab-header-area .tab:selected .tab-label {
+    -fx-background-color: rgb(41,41,41);
 }
 
 /*!* Optionally, change the text color of the selected tab label *!*/
